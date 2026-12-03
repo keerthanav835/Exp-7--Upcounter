@@ -1,5 +1,5 @@
 # Exp-7--Upcounter
-# Design and Verification of a 4-bit Synchronous Up-Counter
+# Design and Verification of a 4-bit Synchronous Up-Counter 
 ## Aim
 To design and verify a 4-bit Synchronous Up-Counter using Verilog HDL, and to observe its behaviour using a testbench and VCD waveform.
 
